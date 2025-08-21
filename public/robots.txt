@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+Disallow: /en/auto/
+Disallow: /check/history/
+
+Sitemap: https://damagedcarvin.com/sitemap.xml
+Sitemap: https://damagedcarvin.com/sitemap-make-page.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v1.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v2.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v3.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v4.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v5.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v6.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v7.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v8.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v9.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v10.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v11.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v12.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v13.xml
+Sitemap: https://damagedcarvin.com/cars-sitemap-v14.xml
